@@ -1,0 +1,54 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#002252;
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(218, 118, 19, 0.9);
+}
+
+h1{
+    color: #002252;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.choice{
+    border: 1px solid #002252;
+    padding: 10px;
+    cursor:pointer;
+    border-radius: 22px;
+    background: #eea731;
+    color:#fff;
+    flex:1;
+    margin:0 5px;
+    transition: transform 0.2s;
+
+
+}
+
+.choice:hover{
+    transform: scale(1.05);
+}
+
+#result{
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #002252;
+}
+
+@media(max-width:400px){
+    .choice{
+        flex-direction: column;
+    }
+    .choice{
+        margin: 5px 0;
+    }
+}
